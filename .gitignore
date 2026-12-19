@@ -9,3 +9,6 @@ output/
 *.pse
 *.pml
 .licenses/
+
+!examples/
+!examples/**
